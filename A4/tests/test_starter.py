@@ -14,6 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from window_count.src.main import analyse
 from runall import run_analyses, save_result
+from clt_slab_checks.src.main import analyse as check_clt_slabs
 
 
 class StarterTests(unittest.TestCase):
@@ -23,8 +24,9 @@ class StarterTests(unittest.TestCase):
             capability = root / "capability"
             capability.mkdir()
             shutil.copy2(ROOT / "runall.py", capability / "runall.py")
-            shutil.copytree(ROOT / "window_count", capability / "window_count",
-                            ignore=shutil.ignore_patterns("__pycache__", "results"))
+            for analysis in ("window_count", "clt_slab_checks"):
+                shutil.copytree(ROOT / analysis, capability / analysis,
+                                ignore=shutil.ignore_patterns("__pycache__", "results"))
             source = capability / "building with spaces.ifc"
             model = ifcopenshell.file(schema="IFC4")
             model.create_entity("IfcWindow", GlobalId=ifcopenshell.guid.new())
@@ -129,6 +131,28 @@ class StarterTests(unittest.TestCase):
                 with self.assertRaises((TypeError, ValueError)):
                     save_result(invalid, results)
             self.assertFalse(results.exists())
+
+    def test_clt_slab_checks_without_klh_slabs_returns_not_assessed(self):
+        model = ifcopenshell.file(schema="IFC4")
+        model.create_entity("IfcSlab", GlobalId=ifcopenshell.guid.new(), Name="Concrete slab")
+        result = check_clt_slabs(model)
+        self.assertEqual(result["slab_count"], 0)
+        self.assertEqual(result["verdict"], "NOT ASSESSED")
+        json.dumps(result, allow_nan=False)  # must be JSON-compatible
+
+    def test_clt_slab_checks_on_course_model_if_available(self):
+        from settings import MODEL_PATH
+        path = Path(MODEL_PATH)
+        if not path.is_absolute():
+            path = ROOT / path
+        if not path.is_file():
+            self.skipTest("MODEL_PATH in settings.py does not point to an IFC file")
+        result = check_clt_slabs(ifcopenshell.open(str(path)))
+        json.dumps(result, allow_nan=False)
+        self.assertGreater(result["slab_count"], 0)
+        for row in result["slabs"]:
+            self.assertIn(row["governing_limit_state"],
+                          {"SLS", "ULS", "EQUAL", "SPAN MISMATCH", "NOT ASSESSED"})
 
 
 if __name__ == "__main__":
