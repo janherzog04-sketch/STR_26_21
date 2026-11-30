@@ -5,9 +5,13 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from window_count.src.main import analyse as count_windows
+from clt_slab_checks.src.main import analyse as check_clt_slabs
 from settings import MODEL_PATH
 
-ANALYSES = {"window_count": count_windows}
+ANALYSES = {
+    "window_count": count_windows,
+    "clt_slab_checks": check_clt_slabs,
+}
 
 
 def save_result(result, results_dir):
