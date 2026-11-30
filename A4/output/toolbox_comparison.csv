@@ -1,0 +1,3 @@
+﻿case,bending_pct,bending_toolbox_pct,longitudinal_shear_pct,longitudinal_shear_toolbox_pct,rolling_shear_pct,rolling_shear_toolbox_pct
+P301,29.20017968695997,29.18,9.558810144085788,9.57,20.985891044068737,21.0
+P401,11.410548236614291,11.47,3.1752857521689486,3.2,6.650667297526631,6.7
