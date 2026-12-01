@@ -22,22 +22,21 @@
 
 ### 1.1 `[Jan]`
 
-**Concept I focused on:** `[e.g. extracting slab geometry and material layers from IFC with IfcOpenShell]`
+**Concept I focused on:** `[group organization; Extracting Geometry from IFC; connect Github with VS Code]`
 
 | | Level (1–3) | Short justification |
 |---|---|---|
-| Beginning of course | `[ ]` | `[e.g. never used IfcOpenShell, little Python]` |
-| End of course | `[ ]` | `[e.g. can write a script that reads, filters and evaluates IFC elements]` |
+| Beginning of course | `[ ]` | `[never used IfcOpenShell, little Python]` |
+| End of course | `[ ]` | `[able to write a script that reads, filters and evaluates IFC elements]` |
 
 **What I learnt:**
-`[...]`
+`[Github, VS Code, Python]`
 
 **What I still need to learn:**
-- `[...]`
-- `[...]`
+- `[How BIM is actually applied in practice]`
 
 **How I might use OpenBIM in the future:**
-`[...]`
+`[Get more in contact with the BIM colleagues at work]`
 
 ### 1.2 `[Nora]`
 
@@ -82,11 +81,11 @@
 ### 2.1 `[Jan]`
 
 - **Did the course process help me answer or define questions I might need later for my thesis?**
-  `[...]`
+  `[Probably not, want to focus on structural engineering]`
 - **Would I have preferred less choice in the use cases?**
-  `[...]`
+  `[No, the freedom was fine!]`
 - **Was the number of tools OK? More or fewer – and which would I leave out?**
-  `[e.g. Blender/Bonsai, IfcOpenShell, Speckle, IDS ... – keep / drop because ...]`
+  `[it were a lot of tools - but it was fine for just getting the know the concept from each tool]`
 
 ### 2.2 `[Nora]`
 
@@ -153,10 +152,12 @@ slab thickness rather than the ultimate limit state (bending, shear).
 ## 6. (Individual) Wrap-up A1–A5
 
 <!-- Conclude the journey: from finding issues (A1) to defining a claim (A2),
-teaching (A3), building a tool (A4) and reflecting (A5). ~100–150 words each. -->
+teaching (A3), building a tool (A4) and reflecting (A5).  -->
 
 ### 6.1 `[Jan]`
-`[...]`
+`[The first two assignments were rather chill; it was also clear what to do;
+third assignment was a bit unclear what to do;
+the actual building of the tool was fun]`
 
 ### 6.2 `[Nora]`
 `[...]`
