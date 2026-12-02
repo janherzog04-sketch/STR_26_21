@@ -89,9 +89,9 @@
 
 ### 2.2 `[Nora]`
 
-- **Thesis questions:** `[...]`
-- **Less choice in use cases?** `[...]`
-- **Number of tools:** `[...]`
+- **Thesis questions:** `[The course process did not help me regarding my future thesis topic, but I can see a possibility of it being included in some ways.]`
+- **Less choice in use cases?** `[The freedom to choose was great, because I could apply the knowledge on my field of interest.]`
+- **Number of tools:** `[Was great, wish we could get into them a little more deeper rather then only understanding the concept]`
 
 ### 2.3 `[Gabriel]`
 
@@ -160,7 +160,7 @@ third assignment was a bit unclear what to do;
 the actual building of the tool was fun]`
 
 ### 6.2 `[Nora]`
-`[...]`
+`[The journey of all the assignments were very smooth and straightforward. All the assignments were building on each other, so the sequence was great to lead us to our final result. We managed to build up our tool from an idea to a fully operational code.]`
 
 ### 6.3 `[Gabriel]`
 `[The first two assignments were straightforward and easy to follow. The tutorial helped us explain how to use GitHub with VS Code. I liked the idea of building a tool as a team, especially working together through GitHub. I would have liked more practice extracting information from IFC models.]`
