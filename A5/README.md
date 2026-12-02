@@ -44,8 +44,8 @@
 
 | | Level (1–3) | Short justification |
 |---|---|---|
-| Beginning of course | `[ ]` | `[had some experience with BIM, but never used IfcOpenShell, little Python]` |
-| End of course | `[ ]` | `[able to filter and evaluate IFC elements, can orientate with IfcOpenShell]` |
+| Beginning of course | `[1]` | `[had some experience with BIM, but never used IfcOpenShell, little Python]` |
+| End of course | `[2]` | `[able to filter and evaluate IFC elements, can orientate with IfcOpenShell]` |
 
 **What I learnt:**
 `[How Github works, analysing IFC models using Python]`
