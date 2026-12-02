@@ -40,21 +40,21 @@
 
 ### 1.2 `[Nora]`
 
-**Concept I focused on:** `[...]`
+**Concept I focused on:** `[SLS check, data collection of results]`
 
 | | Level (1–3) | Short justification |
 |---|---|---|
-| Beginning of course | `[ ]` | `[...]` |
-| End of course | `[ ]` | `[...]` |
+| Beginning of course | `[ ]` | `[had some experience with BIM, but never used IfcOpenShell, little Python]` |
+| End of course | `[ ]` | `[able to filter and evaluate IFC elements, can orientate with IfcOpenShell]` |
 
 **What I learnt:**
-`[...]`
+`[How Github works, analysing IFC models using Python]`
 
 **What I still need to learn:**
-- `[...]`
+- `[How to apply the analysis made, in a workflow in practice]`
 
 **How I might use OpenBIM in the future:**
-`[...]`
+`[Future projects]`
 
 ### 1.3 `[Gabriel]`
 
