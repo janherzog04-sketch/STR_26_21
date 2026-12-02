@@ -1,7 +1,7 @@
 # A5 – Reflect (Group 21, Structures)
 
 > **Group:** STR_26_21 · **Focus area:** Structures · **Role:** Analysts
-> **Members:** `[Jan Herzog - s263326]`, `[Nora Nemes - s263543]`, `[Name 3]`
+> **Members:** `[Jan Herzog - s263326]`, `[Nora Nemes - s263543]`, `[Gabriel Hernandez - s262063]`
 > **Building / report:** Building 308 – Report `26-09-D-STR`
 
 ---
@@ -58,21 +58,21 @@
 
 ### 1.3 `[Gabriel]`
 
-**Concept I focused on:** `[...]`
+**Concept I focused on:** `[IFC data extraction, teamwork with GitHub, ULS check]`
 
 | | Level (1–3) | Short justification |
 |---|---|---|
-| Beginning of course | `[ ]` | `[...]` |
-| End of course | `[ ]` | `[...]` |
+| Beginning of course | `[ ]` | `[	My limited experience with BIM was mostly in modelling. This was my first time working with IFC files and extracting information from a model.]` |
+| End of course | `[ ]` | `[	I could use Python and IfcOpenShell to find elements, read their properties and use that information in simple checks.]` |
 
 **What I learnt:**
-`[...]`
+`[connecting VS Code to GitHub and filtering IFC elements and extracting properties with Python and IfcOpenShell]`
 
 **What I still need to learn:**
-- `[...]`
+- `[Working with IFC exports from different programs]`
 
 **How I might use OpenBIM in the future:**
-`[...]`
+`[Using model data for structural checks]`
 
 ---
 
@@ -95,9 +95,9 @@
 
 ### 2.3 `[Gabriel]`
 
-- **Thesis questions:** `[...]`
-- **Less choice in use cases?** `[...]`
-- **Number of tools:** `[...]`
+- **Thesis questions:** `[Possible topic: automated structural checks using BIM data]`
+- **Less choice in use cases?** `[No, liked the freedom to choose]`
+- **Number of tools:** `[Manageable, would like more IfcOpenShell practice]`
 
 ---
 
@@ -163,5 +163,5 @@ the actual building of the tool was fun]`
 `[...]`
 
 ### 6.3 `[Gabriel]`
-`[...]`
+`[The first two assignments were straightforward and easy to follow. The tutorial helped us explain how to use GitHub with VS Code. I liked the idea of building a tool as a team, especially working together through GitHub. I would have liked more practice extracting information from IFC models.]`
 
