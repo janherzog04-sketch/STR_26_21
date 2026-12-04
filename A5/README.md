@@ -62,8 +62,8 @@
 
 | | Level (1–3) | Short justification |
 |---|---|---|
-| Beginning of course | `[ ]` | `[My limited experience with BIM was mostly in modelling. This was my first time working with IFC files and extracting information from a model.]` |
-| End of course | `[ ]` | `[I could use Python and IfcOpenShell to find elements, read their properties and use that information in simple checks.]` |
+| Beginning of course | `[1]` | `[My limited experience with BIM was mostly in modelling. This was my first time working with IFC files and extracting information from a model.]` |
+| End of course | `[2]` | `[I could use Python and IfcOpenShell to find elements, read their properties and use that information in simple checks.]` |
 
 **What I learnt:**
 `[connecting VS Code to GitHub and filtering IFC elements and extracting properties with Python and IfcOpenShell]`
