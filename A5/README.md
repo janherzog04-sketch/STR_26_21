@@ -26,8 +26,8 @@
 
 | | Level (1–3) | Short justification |
 |---|---|---|
-| Beginning of course | `[ ]` | `[never used IfcOpenShell, little Python]` |
-| End of course | `[ ]` | `[able to write a script that reads, filters and evaluates IFC elements]` |
+| Beginning of course | `[1]` | `[never used IfcOpenShell, little Python]` |
+| End of course | `[2]` | `[able to write a script that reads, filters and evaluates IFC elements]` |
 
 **What I learnt:**
 `[Github, VS Code, Python]`
